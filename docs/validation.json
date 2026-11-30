@@ -10,5 +10,13 @@
   "dataset": "local official checksum verified; network not retried",
   "full_medical_rerun": false,
   "github_uploaded": false,
-  "fresh_clone": "imports/configuration, CPU quickstart and archived-result verification passed"
+  "fresh_clone": "imports/configuration, CPU quickstart and archived-result verification passed",
+  "final_revision": {
+    "date": "2026-11-30",
+    "tests_passed": 35,
+    "public_visibility_verified": true,
+    "remote_commit_before_revision": "ef083b812b08046f310a6afd88977ce8b100624d",
+    "training_rerun": false,
+    "figure_script": "scripts/submission_figures.py"
+  }
 }
