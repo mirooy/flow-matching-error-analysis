@@ -20,3 +20,10 @@ The optional extended GPU synthetic configuration, obsolete final-checkpoint-onl
 ## Final manuscript presentation
 
 The final vector figure set is mapped in final_figure_manifest.json. Quantitative plots use unchanged compact results and analytical formulas through scripts/submission_figures.py. Final medical images are copied without enhancement from the retained panel; recreating that panel requires the undistributed original endpoints. The public panel contains only four licensed real-image examples with attribution and generated samples, not the raw dataset. Course PDFs, private AI records and personal submission information are excluded.
+
+## Versioned sources for the finalized manuscript
+
+- Official baseline comparison: [atong01/conditional-flow-matching](https://github.com/atong01/conditional-flow-matching), commit `7c653857de4c25b979a740ef8b6a5d5ddb09b6c1`.
+- Final research implementation, recorded results and manuscript-aligned figures: [release snapshot](https://github.com/mirooy/flow-matching-error-analysis/tree/a1bb2359cb0239aec90c3e87774efc5ff5779f58), commit `a1bb2359cb0239aec90c3e87774efc5ff5779f58`.
+
+Subsequent documentation-only changes do not alter this implementation or its recorded results. The manuscript cites repository URLs; these version identifiers and artifact manifests provide the precise source correspondence.
