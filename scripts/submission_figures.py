@@ -13,7 +13,7 @@ a=argparse.ArgumentParser();a.add_argument('--output',type=Path,default=P/'runs/
 plt.rcParams.update({'font.size':10,'axes.titlesize':10,'legend.fontsize':8,'pdf.fonttype':42,'axes.spines.top':False,'axes.spines.right':False})
 colors=['#0072B2','#D55E00','#009E73','#CC79A7']
 def save(f,n,png=False):
- f.savefig(O/(n+'.pdf'),bbox_inches='tight')
+ f.savefig(O/(n+'.pdf'),dpi=600,bbox_inches='tight')
  if png:f.savefig(O/(n+'.png'),dpi=600,bbox_inches='tight')
  plt.close(f)
 n=np.array([1,2,4,8,16,32,64]);f,ax=plt.subplots(1,2,figsize=(6.6,2),layout='constrained')
