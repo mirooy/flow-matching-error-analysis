@@ -34,7 +34,7 @@ A retrospectively selected learned field (seed 42, 15k updates, Heun NFE 8→16)
 | Robustness | Fresh subsets, training budgets, batch, width and target regimes | Failure cases and within-/between-model diagnostics |
 | Medical | OrganAMNIST28, Independent-CFM U-Net; 3 seeds × 3 checkpoints × 3 subsets | Low-resolution distributional evaluation; no clinical validation |
 
-The reproduced NPE ordering favors OT, but the Moons OT magnitude differs from the paper. Acceleration regularization is not claimed as a new method. Numerical improvement can coexist with worse reference or low-NFE target fit. All recorded CSVs are retained byte-for-byte; new outputs go to `runs/`.
+The reproduced NPE ordering favors Minibatch OT, but the Two Moons OT-CFM magnitude differs from the paper. Acceleration regularization is not claimed as a new method. Numerical improvement can coexist with worse reference or low-NFE target fit. All recorded CSVs are retained byte-for-byte; new outputs go to `runs/`.
 
 ## Repository structure
 
@@ -103,7 +103,7 @@ python scripts/workflow.py robustness
 
 Run synthetic before robustness: the robustness manifest uses its checkpoints. The regularization study uses SiLU and strengths 0, .001, .01, .1 and 1. Validation selects minimum Euler-8 RMSE among strengths whose mean reference SW2 is at most .01 above baseline. This tolerance is not a statistical noninferiority test. The fixed robustness manifest retains the original selected cells; regenerated validation choices are not silently substituted into it.
 
-Recorded training averaged roughly 6 seconds/model for Independent and 41–50 seconds/model for OT in the baseline, with coupling accounting for most OT time. The full regularization training summed to 52.08 wall-job minutes with four workers; robustness training/evaluation summed to 2,995/809 wall-job seconds. These are historical host-dependent measurements, not runtime promises. Full reruns are substantially larger than the quick start.
+Recorded training averaged roughly 6 seconds/model for Independent and 41–50 seconds/model for Minibatch OT in the baseline, with coupling accounting for most OT time. The full regularization training summed to 52.08 wall-job minutes with four workers; robustness training/evaluation summed to 2,995/809 wall-job seconds. These are historical host-dependent measurements, not runtime promises. Full reruns are substantially larger than the quick start.
 
 ## Medical imaging experiments
 
@@ -126,7 +126,9 @@ python scripts/verify_results.py
 python scripts/rebuild_figures.py
 ```
 
-Outputs are in `runs/figures/publication/`: the analytical control, synthetic solver comparison, medical cancellation example, **all 108 medical contrast cells**, and full validation-strength grid. Main plots use the manuscript plotting routines; the complete-contrast and validation plots are new layouts of unchanged records. Selected versions are in `figures/`. No image enhancement or new experimental measurements are involved.
+Outputs are in `runs/figures/publication/`: seven final vector figures covering the Gaussian counterexample, synthetic comparison, medical quantitative example, validation-strength grid, medical numerical convergence, medical distributional quality and all 108 medical contrast cells. `scripts/submission_figures.py` is the implementation; NumPy and Matplotlib are the only direct plotting dependencies, already pinned in `requirements.txt`. Coupling legends distinguish Independent and Minibatch OT. Model names are Independent-CFM and OT-CFM.
+
+The exact final figure files are in `figures/`; [the figure manifest](docs/final_figure_manifest.json) records their hashes and input requirements. No training, thresholds or recorded measurements are changed. PDF metadata timestamps may differ across builds; rendered content is checked separately.
 
 ## Testing
 
@@ -147,6 +149,14 @@ Checks cover regression moments, coupling, differentiation through the accelerat
 
 No blanket license has been assigned; see [licensing and attribution](docs/LICENSING.md). This repository is public, as verified through the GitHub API on 2026-11-30. Private interaction records, personal submission metadata, raw medical data and large checkpoints are excluded.
 
-## Final manuscript figures
+## Native-resolution medical examples
 
-Run `python scripts/submission_figures.py` to rebuild the exact Gaussian counterexample, four-panel medical quantitative plot and complete vector contrast heatmap from compact records. To reproduce the qualitative medical panel, also pass `--endpoints PATH_TO_eval_42_15000_0/endpoints.npz`; the endpoint archive is not distributed. This uses the first four stored samples, nearest-neighbor display at native 28 × 28 resolution, and identical grayscale clipping only for display. It performs no training or image enhancement.
+The final `figures/medical_native.pdf` retains the original 28 × 28 pixels, four real held-out images and four shared-noise generated columns (Heun NFE 8, Heun NFE 16 and DOP853). No enhancement or sample replacement was applied. Real-image attribution and display transformations are documented in [licensing](docs/LICENSING.md).
+
+To regenerate this optional panel, run:
+
+```bash
+python scripts/submission_figures.py --endpoints PATH_TO_eval_42_15000_0/endpoints.npz
+```
+
+The original endpoint archive is not distributed. The published panel can be inspected, but cannot be reconstructed from the compact results alone. This limitation does not affect the seven quantitative vector plots. Full original checkpoint-to-endpoint verification also requires undistributed checkpoints and arrays.

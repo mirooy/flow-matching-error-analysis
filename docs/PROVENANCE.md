@@ -16,3 +16,7 @@ The package excludes the original datasets, checkpoints and endpoint/trajectory 
 Publication figures are regenerated from copied CSV/JSON measurements. The main synthetic and medical plots use adapted final-manuscript plotting routines. All-cell and validation-grid layouts are newly rendered from the unchanged records. New quick-start measurements are stored only in runs/ and are never merged with recorded results.
 
 The optional extended GPU synthetic configuration, obsolete final-checkpoint-only medical plotter, historical reports, course-specific manuscript PDFs, chat records and internal audits are excluded. No third-party source PDFs or upstream implementation are vendored. Full publication mathematical notation is summarized in THEORY.md; full reference citations are in references.bib.
+
+## Final manuscript presentation
+
+The final vector figure set is mapped in final_figure_manifest.json. Quantitative plots use unchanged compact results and analytical formulas through scripts/submission_figures.py. Final medical images are copied without enhancement from the retained panel; recreating that panel requires the undistributed original endpoints. The public panel contains only four licensed real-image examples with attribution and generated samples, not the raw dataset. Course PDFs, private AI records and personal submission information are excluded.

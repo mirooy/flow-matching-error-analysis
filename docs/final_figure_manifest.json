@@ -1,0 +1,50 @@
+[
+  {
+    "figure": "figures/gaussian_main.pdf",
+    "manuscript_figure": "gaussian_main.pdf",
+    "sha256": "a7288995224d65292e3e6bcfb196bbd51ffd63cfb03e4cb7112d8e2f04d1cbf3",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/synthetic_final.pdf",
+    "manuscript_figure": "synthetic_final.pdf",
+    "sha256": "57d876661f6b060e93959a3328556b0844ef398dde9982454ee9be9804066d6b",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/medical_final.pdf",
+    "manuscript_figure": "medical_final.pdf",
+    "sha256": "0276577c62e8ac7df517484d9e5f5dd70871d6fdca569224ef7f2640f55d3d16",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/regularization_validation.pdf",
+    "manuscript_figure": "supplement_lambda_grid.pdf",
+    "sha256": "e6d29a42cc385cc7337aa331c3af7ec2f1e9362822495fee3397446e462d8309",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/medical_numerical_convergence.pdf",
+    "manuscript_figure": "medical/02_numerical_rmse.pdf",
+    "sha256": "ea2120a65dfaf0f360e568bcc88370d82437e09b5a219b383de43a39f348dc28",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/medical_distribution_quality.pdf",
+    "manuscript_figure": "medical/03_distribution_sw2.pdf",
+    "sha256": "d6c788215e623298d5cd4afdec78ba17a7b51d92daa7cf111aca8429cc2c9012",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/complete_medical_contrasts.pdf",
+    "manuscript_figure": "medical/06_robustness_complete.pdf",
+    "sha256": "8f09a4adb8deabecda79a8e940655795435e17d6131fd0c051d197855ac06c5c",
+    "reproduction": "scripts/submission_figures.py; compact recorded aggregates or exact Gaussian formula"
+  },
+  {
+    "figure": "figures/medical_native.pdf",
+    "manuscript_figure": "medical_native.pdf",
+    "sha256": "48b85bbea894ed831b50fdfda18e1bc2c83a12daa68334b372c465a9b5906a85",
+    "reproduction": "requires undistributed eval_42_15000_0/endpoints.npz"
+  }
+]
