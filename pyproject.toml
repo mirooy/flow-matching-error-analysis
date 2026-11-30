@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=59.6", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-matching-error-analysis"
+version = "0.1.0"
+description = "A theoretical and empirical study of numerical integration and distributional errors in Flow Matching."
+requires-python = ">=3.10,<3.12"
+dependencies = ["numpy==1.24.4", "scipy==1.10.1", "matplotlib==3.7.5", "torch==2.4.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

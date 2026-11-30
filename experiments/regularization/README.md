@@ -1,0 +1,1 @@
+The five-strength validation grid uses `configs/synthetic/regularization/cpu.json`. Select on validation before original-test evaluation. Full settings and outputs are distinct from the lightweight demonstration.

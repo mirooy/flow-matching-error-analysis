@@ -1,0 +1,33 @@
+{
+  "python_class": "OrganAMNIST",
+  "description": "The OrganAMNIST is based on 3D computed tomography (CT) images from Liver Tumor Segmentation Benchmark (LiTS). It is renamed from OrganMNIST_Axial (in MedMNIST v1) for simplicity. We use bounding-box annotations of 11 body organs from another study to obtain the organ labels. Hounsfield-Unit (HU) of the 3D images are transformed into gray-scale with an abdominal window. We crop 2D images from the center slices of the 3D bounding boxes in axial views (planes). The images are resized into 1\u00d728\u00d728 to perform multi-class classification of 11 body organs. 115 and 16 CT scans from the source training set are used as training and validation set, respectively. The 70 CT scans from the source test set are treated as the test set.",
+  "url": "https://zenodo.org/records/10519652/files/organamnist.npz?download=1",
+  "MD5": "68e3f8846a6bd62f0c9bf841c0d9eacc",
+  "url_64": "https://zenodo.org/records/10519652/files/organamnist_64.npz?download=1",
+  "MD5_64": "2dcccc29b88e6da5a01161ef20cda288",
+  "url_128": "https://zenodo.org/records/10519652/files/organamnist_128.npz?download=1",
+  "MD5_128": "eeae80d0a227a8d099027e1b3cfd3b60",
+  "url_224": "https://zenodo.org/records/10519652/files/organamnist_224.npz?download=1",
+  "MD5_224": "50747347e05c87dd3aaf92c49f9f3170",
+  "task": "multi-class",
+  "label": {
+    "0": "bladder",
+    "1": "femur-left",
+    "2": "femur-right",
+    "3": "heart",
+    "4": "kidney-left",
+    "5": "kidney-right",
+    "6": "liver",
+    "7": "lung-left",
+    "8": "lung-right",
+    "9": "pancreas",
+    "10": "spleen"
+  },
+  "n_channels": 1,
+  "n_samples": {
+    "train": 34561,
+    "val": 6491,
+    "test": 17778
+  },
+  "license": "CC BY 4.0"
+}

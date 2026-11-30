@@ -1,0 +1,746 @@
+[
+  {
+    "id": "budget_gmm_independent_42_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_independent_42_0.1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0.1,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_independent_43_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_independent_43_0.1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0.1,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_independent_44_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_independent_44_0.1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0.1,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_42_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_42_1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_43_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_43_1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_44_0",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_gmm_ot_44_1",
+    "family": "budget",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_42_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_42_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 42,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_43_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_43_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 43,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_44_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_independent_44_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "independent",
+    "seed": 44,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_42_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_42_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 42,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_43_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_43_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 43,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_44_0",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "budget_moons_ot_44_1",
+    "family": "budget",
+    "dataset": "moons",
+    "method": "ot",
+    "seed": 44,
+    "lam": 1.0,
+    "regime": "base",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      500,
+      1500,
+      3000,
+      6000
+    ]
+  },
+  {
+    "id": "modes16_gmm_independent_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "modes16_gmm_independent_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "modes16_gmm_independent_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "modes16_gmm_ot_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "modes16_gmm_ot_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "modes16_gmm_ot_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "modes16",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_independent_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_independent_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_independent_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_ot_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_ot_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "anisotropic_gmm_ot_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "anisotropic",
+    "batch": 256,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_independent_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_independent_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_independent_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_ot_42_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_ot_43_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "batch64_gmm_ot_44_0",
+    "family": "regime",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "batch64",
+    "batch": 64,
+    "width": 64,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_independent_42_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 42,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_independent_43_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 43,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_independent_44_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "independent",
+    "seed": 44,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_ot_42_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 42,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_ot_43_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 43,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  },
+  {
+    "id": "width32_gmm_ot_44_0",
+    "family": "capacity",
+    "dataset": "gmm",
+    "method": "ot",
+    "seed": 44,
+    "lam": 0,
+    "regime": "width32",
+    "batch": 256,
+    "width": 32,
+    "checkpoints": [
+      3000
+    ]
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_run.py",
+    "release": "scripts/regularization_run.py",
+    "source_sha256": "8de5fb9b6c4897f49e2428386ddc85bb678bbc7c2d9005ba4913d926298b848f",
+    "release_sha256": "452bc732b7f80096f06cbfc5040a3d295d55d542905159263c2f8a39af53cf95",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_download.py",
+    "release": "scripts/medical_download.py",
+    "source_sha256": "0bc5fbb8a4144d8538b3881df4a16775f62f20d4d73835c3a7cd41cd09c0a98e",
+    "release_sha256": "0270b2885bf40c24cfaac0ca4c578d3f358ff316a5f1487b0683632cc58ea7ac",
+    "change": "identifier/path migration; write verification manifest under ignored runs/verification"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/revision_cache.py",
+    "release": "scripts/cache_integrity.py",
+    "source_sha256": "284217338b04cf70d5e2c85dee9ec4c786af335d192cd1571ffbfeb47960444a",
+    "release_sha256": "7344ed03c67a83ae4e45076734cc4f4d65b5637b6962b39aa1076e83ece0f9c8",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_model.py",
+    "release": "scripts/medical_model.py",
+    "source_sha256": "4e92d46138ec25d31d3b7bb503833b7c42b80bd0e9a590e0f0b38d15bce7dd2b",
+    "release_sha256": "4e92d46138ec25d31d3b7bb503833b7c42b80bd0e9a590e0f0b38d15bce7dd2b",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_common.py",
+    "release": "scripts/robustness_common.py",
+    "source_sha256": "994022435348a0576626ed85a0c61311942c4ffece70e447bfecaea5b6fd48f7",
+    "release_sha256": "12a9e3503fee0081804996ee80a2d7a9813cf1bf4969144e67f36f9efb7fa1ac",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/verify_phase2.py",
+    "release": "scripts/analytical_controls.py",
+    "source_sha256": "b253ae9804e112dbd88e1b3ab093e515267e6e444d2b559ad30bc52f23f21d87",
+    "release_sha256": "415b7d2457b2e50bc576f19652157776b80e4d0599481fa7bc4cb805da2efdd9",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_analyze.py",
+    "release": "scripts/baseline_analyze.py",
+    "source_sha256": "a1bb766a8f784bf32f996163a682f5c96327816b03d09a8a4ae019cd8349f915",
+    "release_sha256": "c50780313f7120e7a7546d95d1a8f41704b244ad0814beaa04af32b52c9955c8",
+    "change": "identifier/path migration; create missing output parents; cap displayed trajectories at available count for lightweight configurations"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_mechanism_summary.py",
+    "release": "scripts/regularization_mechanism_summary.py",
+    "source_sha256": "86d0c83cf179e41e5b5bdc283a7f93af61ded3568b595991c1f0f1f2cce816ee",
+    "release_sha256": "d598f4ec2aaf2c4359a2e1fd15cfd84a15e9f16359344fa1e0998434f1e890b9",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_train.py",
+    "release": "scripts/robustness_train.py",
+    "source_sha256": "5441f67ecd1001c1ab2e399ab9783af66e35289fbe14a72779a6155fdb3daca9",
+    "release_sha256": "67c1c0e6dc6f0fa0a0b5e0b96d435a582bb369ad7368ff9dabf2ca6bf305bcb7",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_evaluate.py",
+    "release": "scripts/robustness_evaluate.py",
+    "source_sha256": "23452f8ddac62656ab667269c9d58ba8972e14f3c98af33958a6c1de770922ce",
+    "release_sha256": "1226c1e2f672e0ba8d64b4a193e0e6e79e9630b3185d6cf8f68ff4daeca9a192",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_analyze.py",
+    "release": "scripts/medical_analyze.py",
+    "source_sha256": "5c96a78f964feacfdd07befc351ae0c0fd1a4a48d59ea28cbf74a217d20d9cc8",
+    "release_sha256": "8c51086b6aa98fe33f2f3b44aa16a21ed2c22315838411bf07064a127ee26a89",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_train.py",
+    "release": "scripts/regularization_train.py",
+    "source_sha256": "842adc3a4bdba8c49246cec4a41b68551ff76aef445bdcf0d0c0c6aa61ea29ea",
+    "release_sha256": "ee77b6f7182e6e3312275542da12176e7aee9fb211833d4b2e1838c7160753d3",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_analyze.py",
+    "release": "scripts/robustness_analyze.py",
+    "source_sha256": "58451a334947ab4ee7a8480279f7de3fa9f9208a5b3d6cf3912cc5c8fb9838c4",
+    "release_sha256": "56f66bd1d58649750c49c9c2f4703d4d51530858c2316e21218713419ea1f6c2",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_diagnostics.py",
+    "release": "scripts/medical_diagnostics.py",
+    "source_sha256": "c0a8c827a5656f5cca5af8e8bbcc7788c2f391c4a64dd69ad1f168cdd137e099",
+    "release_sha256": "c0a8c827a5656f5cca5af8e8bbcc7788c2f391c4a64dd69ad1f168cdd137e099",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_extended_analysis.py",
+    "release": "scripts/robustness_extended_analysis.py",
+    "source_sha256": "ab02c0fbd58cd7b08df1e8381e7ebccd81bac31dd61e46aa09fae1fc6a04f4dd",
+    "release_sha256": "dccf910925631b052e437b87626a2ed760d7d8907c2b2fb1dccb54b87a2bb61a",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_analyze.py",
+    "release": "scripts/regularization_analyze.py",
+    "source_sha256": "a794476774b7e9ed2ca52caff9248be2aa15cdad73abc5ad6ef9882ec786e35d",
+    "release_sha256": "5514e91d2a9bdd18e0d603c1f15e7601f2b2cf13cbd8ea0923455774324c0881",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_run.py",
+    "release": "scripts/medical_run.py",
+    "source_sha256": "7b0e9fd16b8968a53f58595eeb312f7d1255a29cfd82efc724cf5b1cd859d1a3",
+    "release_sha256": "67bb5cd4e310ef2194916a22ee91973db565b872ed0f720618d2606b46f1cd6f",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_evaluate.py",
+    "release": "scripts/baseline_evaluate.py",
+    "source_sha256": "c0800463268bb7e396f2fd8827bbde47c0d5dc2ab42a08bb07b792b183e42536",
+    "release_sha256": "13ca08d64ca75ca97b1b650f3f7498cff5598d5e547b9fdbcb52bfa9aad84a35",
+    "change": "scientific rename/path migration; cast convergence comparison to native bool for JSON serialization; numerical calculation unchanged"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_condition_analysis.py",
+    "release": "scripts/baseline_condition_analysis.py",
+    "source_sha256": "f2bb192f7317a7fdab133097ccf34de5ac9cafd4f58ecc8e7c65f057e34038d3",
+    "release_sha256": "f2bb192f7317a7fdab133097ccf34de5ac9cafd4f58ecc8e7c65f057e34038d3",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_field_error.py",
+    "release": "scripts/robustness_field_error.py",
+    "source_sha256": "7a6a59a57f77f288a30132fce184ebfcf9de1c3eb6617cefc61ef86386d6ecd8",
+    "release_sha256": "2d9c3e0fc51348642471c28bc401f7d23385f32230ac925ccc0ef6eab7f9ec33",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_figures.py",
+    "release": "scripts/robustness_figures.py",
+    "source_sha256": "960b8d48a549ad7d800998f3cc32af9a512d49433931a7de80f0e4a02669dbf9",
+    "release_sha256": "336b402ff241bae74def0ebbe2e0a3319aeecf9ae9abedf3349fbc7571961824",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase6_run.py",
+    "release": "scripts/robustness_run.py",
+    "source_sha256": "21d05d953e3239fbe77a9c67b798e64a79c8b131f6a041aaa6a70ade0b1d4f19",
+    "release_sha256": "eb36972319e366bc94cf6edf5db9c0ccf4ce12281a828ec268fe029a434c9fa3",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_prior_failure.py",
+    "release": "scripts/baseline_cancellation.py",
+    "source_sha256": "cf84c57b8516fc4faf15d3c28a72413b4be08dc7684c4e322b7d8cbe00188816",
+    "release_sha256": "8e73379b9a97655849a60bf6fe69b114caa180d072cbfaf9982b9b6ddc96d2fc",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_evaluate.py",
+    "release": "scripts/regularization_evaluate.py",
+    "source_sha256": "c5a320d28037d96ea741fe9e62fe1a825a57fb5c3c66d6805c1c173c1e18d351",
+    "release_sha256": "116dd0b03c97b308d18e28f3bf1eca9f644a59c39e00849d86fd2a7637b3be0d",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_train.py",
+    "release": "scripts/baseline_train.py",
+    "source_sha256": "2725a8730b8ecc5f49115a8a6960393c101422cd72e2a9fbca026abb020f7d49",
+    "release_sha256": "7c9fa1dd66d1a91516a4df44c863f8a4d394a5e70422f96ea228dd7b152c0439",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase5_figures_extra.py",
+    "release": "scripts/regularization_figures_extra.py",
+    "source_sha256": "2bc0aeb10638f8c3f034350429b901a57b5c2c77c2b6854ae340118ae34715a7",
+    "release_sha256": "9f9ae9c05b9e4ed94ddb37321f95d537a623a871b1df33c175e707a743abb44a",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_timewarp.py",
+    "release": "scripts/baseline_timewarp.py",
+    "source_sha256": "d85876cc6e32673d9b299ee7866bd9cacfaaa6d28a5d3c446d0048dbc91d1679",
+    "release_sha256": "e260b773b56a8bf05f637a50a3706ebcb06de0e46eec89df2c732b3720ad7b92",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase7_core.py",
+    "release": "scripts/medical_core.py",
+    "source_sha256": "4263ac8c009530e43e8a141e8e3f3ca6e3601678b58a200aec738440747778a8",
+    "release_sha256": "ec72dcd1d86b2236311f482889f089148e2a97d7a255daf853b9e80197a5befb",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/scripts/phase34_scale_sensitivity.py",
+    "release": "scripts/baseline_scale_sensitivity.py",
+    "source_sha256": "ff618ed46e5744ef7c5050f14b1a70d11a375241d52827c6a9fff3407ec6b496",
+    "release_sha256": "ff618ed46e5744ef7c5050f14b1a70d11a375241d52827c6a9fff3407ec6b496",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/src/fmdynamics/__init__.py",
+    "release": "src/fmdynamics/__init__.py",
+    "source_sha256": "7cd577f30c1aa5b9c660ddf6df558cc9bdcf118a763792a8c2dbb5095b57fd82",
+    "release_sha256": "7cd577f30c1aa5b9c660ddf6df558cc9bdcf118a763792a8c2dbb5095b57fd82",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/src/fmdynamics/phase34.py",
+    "release": "src/fmdynamics/synthetic.py",
+    "source_sha256": "7dc9dcf6f3c7775f40d7e81e4f31f073779a843c8415085cd62fc216dbc7f157",
+    "release_sha256": "48de7b23eadec7d836742d78f9767429e4dff80ef35811a692e93ed049ecfbac",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/src/fmdynamics/core.py",
+    "release": "src/fmdynamics/core.py",
+    "source_sha256": "a668bb744f9ea0eedfec7e849ae81e0c3856cb14f9e82ca447381d03ee8ea81b",
+    "release_sha256": "a668bb744f9ea0eedfec7e849ae81e0c3856cb14f9e82ca447381d03ee8ea81b",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_phase7_handoff.py",
+    "release": "tests/test_medical_handoff.py",
+    "source_sha256": "7781b60f13fe79782ddd06ca64033bcb14465dc44857cc96b677f0f71efc5622",
+    "release_sha256": "63e300a8e5068f71b0463165c04a127ed835755201c841e20b48791f11c584a7",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_phase5.py",
+    "release": "tests/test_regularization.py",
+    "source_sha256": "168f0ef417ec2f7f93aca9599034b460e03a21ea4d06f5f7c2f53b3478a8fe03",
+    "release_sha256": "0d6455c0b97bdefa043ddc5800a3842d47bcd20e1a2b2e1240795f64da54c0ac",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_phase6.py",
+    "release": "tests/test_robustness.py",
+    "source_sha256": "3e8a61b8cae34c4ddb29e4f9aa0d5a94d31e2a9a732c6331df10946e749c94c7",
+    "release_sha256": "12a2885ad2ad9d898e61024ddfa3346f298ed3214e3b758b2769899b129caffa",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_math.py",
+    "release": "tests/test_math.py",
+    "source_sha256": "faba1cc71ee5ed52d96e99ce638ae65df92535d7872a5ab93d83d719f17c2e6f",
+    "release_sha256": "faba1cc71ee5ed52d96e99ce638ae65df92535d7872a5ab93d83d719f17c2e6f",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_phase34.py",
+    "release": "tests/test_baseline.py",
+    "source_sha256": "9569ed25c76360f671ddf09894617cd7fc4168f22c7ea831059b95f921e3c318",
+    "release_sha256": "0e077a43611b98f75081241eef709976455f6207a95e002feccaa83581d2e34b",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/tests/test_phase7.py",
+    "release": "tests/test_medical.py",
+    "source_sha256": "05f847234c982426e8de74b685f97fea1d8a6f700b13177dd5cd01614e8e5a63",
+    "release_sha256": "77a059e23bd7739d0fe699e9664466e0a54711771ec532b38d3e9782b2d72041",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase7/cpu_smoke.json",
+    "release": "configs/medical/cpu_smoke.json",
+    "source_sha256": "7561edae28ef4defb9b3f05b3fb3b4301c972834b90aa810fd9d16f8dd08bfc5",
+    "release_sha256": "ad1e0be96c0227454e1fd6983e058813d489c8d8fe802753e6c753973967a8e2",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase7/gpu.json",
+    "release": "configs/medical/gpu.json",
+    "source_sha256": "6d211af4f0b0893fe1ab982da1286bc1aa589a60c7bb65a3f2ca052adbe0446e",
+    "release_sha256": "c24c59975c4b0ae05521b60c399a38cc59860a0f4b7f5a0ea719988fd4c16519",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase5/cpu.json",
+    "release": "configs/synthetic/regularization/cpu.json",
+    "source_sha256": "8df20f65d38dd9b23d5962b6e28b8d284f216d97894e8843360fe8af0e07e057",
+    "release_sha256": "2e0d847037dcabc57d51b0bd70fe89a0f1369f99089023fd311cc839ec4ec5b3",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase34/cpu.json",
+    "release": "configs/reproduction/cpu.json",
+    "source_sha256": "8269ff3bc66ea3d766ab7528c1c18470f1403f9bb79d192c03b268e889c523b3",
+    "release_sha256": "28f6ee4dfc47d3d997676826ea30c83d81fa3ac050fc164b78fd1f2dd2698b7b",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase6/evaluations.json",
+    "release": "configs/synthetic/robustness/evaluations.json",
+    "source_sha256": "b2f59914e6b4351682acd1d653458f3d4028a7c3d2f8ec70c0759fee7cb06d74",
+    "release_sha256": "d451d2f939a238eb77aa780bfa390e85039f3bd9faaae21cb9d4d256a6e61f82",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase6/tasks.json",
+    "release": "configs/synthetic/robustness/tasks.json",
+    "source_sha256": "a12b96614b08ec661de4de623ea6ec0a49e7a3bbdf34af6ae03567c3e61c22e0",
+    "release_sha256": "486f2179a6d783b6ccec72f938f83e469847a8753d214ff926a160d86a9cbe1b",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/configs/phase6/protocol.json",
+    "release": "configs/synthetic/robustness/protocol.json",
+    "source_sha256": "b794897123f211123a827d323ee3675428eaf3c0f325333842a8f91706d92773",
+    "release_sha256": "c74c5199172cbc98b5faf868557bac6f44877704662a72e86808e631e1d3160f",
+    "change": "identifier/path/comment migration"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/factorial_interaction_aggregates.csv",
+    "release": "results/regularization/factorial_interaction_aggregates.csv",
+    "source_sha256": "1ce705ebbc7b4d774ba20edb709e608184d9cb590009b729d5e15409c1cc9136",
+    "release_sha256": "1ce705ebbc7b4d774ba20edb709e608184d9cb590009b729d5e15409c1cc9136",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/solver_refinement_failures.csv",
+    "release": "results/regularization/solver_refinement_failures.csv",
+    "source_sha256": "f1671352d1457b2afd6f46482fe9f6457af9cd94a456cda5cc11b3cd4d7fd725",
+    "release_sha256": "f1671352d1457b2afd6f46482fe9f6457af9cd94a456cda5cc11b3cd4d7fd725",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/selected_test_paired.csv",
+    "release": "results/regularization/selected_test_paired.csv",
+    "source_sha256": "04716b3c60b9eabd7034133d40adb4446336853e361d7526b9d91ac6197144fd",
+    "release_sha256": "04716b3c60b9eabd7034133d40adb4446336853e361d7526b9d91ac6197144fd",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/factorial_interaction.csv",
+    "release": "results/regularization/factorial_interaction.csv",
+    "source_sha256": "a40ef5dbabd8bf40fdd49f665c0afb28d305b52a370f8b6b39cce4d4f1ba7486",
+    "release_sha256": "a40ef5dbabd8bf40fdd49f665c0afb28d305b52a370f8b6b39cce4d4f1ba7486",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/primary_paired_deltas.csv",
+    "release": "results/regularization/primary_paired_deltas.csv",
+    "source_sha256": "09d707eb9ec28d040172a2c053e1e3929b7b553e19746a7ea7ad94ea493b0b94",
+    "release_sha256": "09d707eb9ec28d040172a2c053e1e3929b7b553e19746a7ea7ad94ea493b0b94",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/between_model_correlations.csv",
+    "release": "results/regularization/between_model_correlations.csv",
+    "source_sha256": "26a2b8b9977d06161c5ac24529fe05524f7e45cfb1d1b9e9dcd8c33fa93b6013",
+    "release_sha256": "26a2b8b9977d06161c5ac24529fe05524f7e45cfb1d1b9e9dcd8c33fa93b6013",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/mechanism_time_stability.csv",
+    "release": "results/regularization/mechanism_time_stability.csv",
+    "source_sha256": "54ec1a8ef53d690fda9d450d06757e4f43be0ff350d819446c6ef60ebaa7d7a3",
+    "release_sha256": "54ec1a8ef53d690fda9d450d06757e4f43be0ff350d819446c6ef60ebaa7d7a3",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/within_model_correlations.csv",
+    "release": "results/regularization/within_model_correlations.csv",
+    "source_sha256": "3052ea2c57560df4bc20760430adb6c734fadff52532abd2ea9f19f0a095a1e9",
+    "release_sha256": "3052ea2c57560df4bc20760430adb6c734fadff52532abd2ea9f19f0a095a1e9",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/selection.json",
+    "release": "results/regularization/selection.json",
+    "source_sha256": "166d802fce7065516c1da36923ea7aa55f3f0520a776078df7aebc04a7431d83",
+    "release_sha256": "166d802fce7065516c1da36923ea7aa55f3f0520a776078df7aebc04a7431d83",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/all_solver_metrics.csv",
+    "release": "results/regularization/all_solver_metrics.csv",
+    "source_sha256": "1c652251935de8eed911f6e6bf41cbd9dd01834fa2d0799e4ec4306f61164a9f",
+    "release_sha256": "1c652251935de8eed911f6e6bf41cbd9dd01834fa2d0799e4ec4306f61164a9f",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/pareto_validation.csv",
+    "release": "results/regularization/pareto_validation.csv",
+    "source_sha256": "bf19f60fec94b94e076ae38db9359d08d6da245bfa9aa1b035d3447abfd56a4c",
+    "release_sha256": "bf19f60fec94b94e076ae38db9359d08d6da245bfa9aa1b035d3447abfd56a4c",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/sampling_efficiency_threshold.csv",
+    "release": "results/regularization/sampling_efficiency_threshold.csv",
+    "source_sha256": "02b17e3569b117ac90ae7e32fd212622b182c0e65b7b5756a33e60622c09d930",
+    "release_sha256": "02b17e3569b117ac90ae7e32fd212622b182c0e65b7b5756a33e60622c09d930",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/model_aggregates.csv",
+    "release": "results/regularization/model_aggregates.csv",
+    "source_sha256": "3dac7428ed045a1e019b75f50eb16ae5d57d8684bf8828076fcaf2705e9811cd",
+    "release_sha256": "3dac7428ed045a1e019b75f50eb16ae5d57d8684bf8828076fcaf2705e9811cd",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/phase34_quantile_cancellation.csv",
+    "release": "results/regularization/baseline_quantile_cancellation.csv",
+    "source_sha256": "d482950eef543bf5fa73c9827bcb68dc3c279c6f0a2b00040ca6841599c050d9",
+    "release_sha256": "d482950eef543bf5fa73c9827bcb68dc3c279c6f0a2b00040ca6841599c050d9",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/primary_paired_aggregates.csv",
+    "release": "results/regularization/primary_paired_aggregates.csv",
+    "source_sha256": "edb6176364b97ef9c05f8716079f3655200fd910fa90f3b740ca08bb2977ddad",
+    "release_sha256": "edb6176364b97ef9c05f8716079f3655200fd910fa90f3b740ca08bb2977ddad",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/late_loss_scales.csv",
+    "release": "results/regularization/late_loss_scales.csv",
+    "source_sha256": "c10c2748e2cff00081211503982df6b3733483f178f5556969aaadc72ee79c64",
+    "release_sha256": "c10c2748e2cff00081211503982df6b3733483f178f5556969aaadc72ee79c64",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase5/seed_aggregates.csv",
+    "release": "results/regularization/seed_aggregates.csv",
+    "source_sha256": "fff6c74e6efe0a547044854898f02213d1446b4df155ae198fdd31dc35dfa965",
+    "release_sha256": "fff6c74e6efe0a547044854898f02213d1446b4df155ae198fdd31dc35dfa965",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase34/seed_aggregates.csv",
+    "release": "results/baseline/seed_aggregates.csv",
+    "source_sha256": "9820044e3c299d1356fffbca9be3ac9aaa32bda70ad982456a28f42bc0791bb5",
+    "release_sha256": "9820044e3c299d1356fffbca9be3ac9aaa32bda70ad982456a28f42bc0791bb5",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase34/core/model_seed_aggregates.csv",
+    "release": "results/baseline/core/model_seed_aggregates.csv",
+    "source_sha256": "e0b9eb85fa769b46e652059a642c8e59b3e28bd74b5fe012be476382d9354134",
+    "release_sha256": "e0b9eb85fa769b46e652059a642c8e59b3e28bd74b5fe012be476382d9354134",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase34/core/all_solver_metrics.csv",
+    "release": "results/baseline/core/all_solver_metrics.csv",
+    "source_sha256": "a32b843b17edc5f3d7738231c9f4df2270e9a32fff7540e71c8d73ea69dff158",
+    "release_sha256": "a32b843b17edc5f3d7738231c9f4df2270e9a32fff7540e71c8d73ea69dff158",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/primary_mismatch_clusters.csv",
+    "release": "results/robustness/primary_mismatch_clusters.csv",
+    "source_sha256": "751e76a956d84e5ce028441bafc4ce09a585a2feadc77f37b9dbbef5702eca0a",
+    "release_sha256": "751e76a956d84e5ce028441bafc4ce09a585a2feadc77f37b9dbbef5702eca0a",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/adjacent_mismatch_descriptive.csv",
+    "release": "results/robustness/adjacent_mismatch_descriptive.csv",
+    "source_sha256": "7f03507eb767ae983916242e55982a43d7b4ce947e1457f4987aa2d931ff7962",
+    "release_sha256": "7f03507eb767ae983916242e55982a43d7b4ce947e1457f4987aa2d931ff7962",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/geometry_quadrature_check.csv",
+    "release": "results/robustness/geometry_quadrature_check.csv",
+    "source_sha256": "4abfd2f47c70bbb354534ad6c21ce59ea4d05664f176cb4ab8497045299a7bc2",
+    "release_sha256": "4abfd2f47c70bbb354534ad6c21ce59ea4d05664f176cb4ab8497045299a7bc2",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/selected_paired_cells.csv",
+    "release": "results/robustness/selected_paired_cells.csv",
+    "source_sha256": "5dc42f74da53ef49af10af807557880b8c787cdf94fb51bec3c36e28e471ca53",
+    "release_sha256": "5dc42f74da53ef49af10af807557880b8c787cdf94fb51bec3c36e28e471ca53",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/raw_metrics.csv",
+    "release": "results/robustness/raw_metrics.csv",
+    "source_sha256": "ad26f5325ad93dbece6d153d8c185eb4fe947f4f0527aa5b09aedab52c448324",
+    "release_sha256": "ad26f5325ad93dbece6d153d8c185eb4fe947f4f0527aa5b09aedab52c448324",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/robustness_pareto.csv",
+    "release": "results/robustness/robustness_pareto.csv",
+    "source_sha256": "20f3b981c17e526730c21c3547ea00152fe9b189ad5b184508f761f7dd549702",
+    "release_sha256": "20f3b981c17e526730c21c3547ea00152fe9b189ad5b184508f761f7dd549702",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/model_geometry_summary.csv",
+    "release": "results/robustness/model_geometry_summary.csv",
+    "source_sha256": "18d2f047d6202b94a52b96c54295a8a50151b73263e84f9a6419a9bf880d9170",
+    "release_sha256": "18d2f047d6202b94a52b96c54295a8a50151b73263e84f9a6419a9bf880d9170",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/budget_checkpoint_changes.csv",
+    "release": "results/robustness/budget_checkpoint_changes.csv",
+    "source_sha256": "13626ff752015bdcdfd76155aee7d6f0e19ab45a131f7c676d1ba3b456b50083",
+    "release_sha256": "13626ff752015bdcdfd76155aee7d6f0e19ab45a131f7c676d1ba3b456b50083",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/between_model_correlations.csv",
+    "release": "results/robustness/between_model_correlations.csv",
+    "source_sha256": "b4181065650fce2799b423c0eed80c49c8f62ff49bfe69ef1560361802c1e71e",
+    "release_sha256": "b4181065650fce2799b423c0eed80c49c8f62ff49bfe69ef1560361802c1e71e",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/metric_disagreement.csv",
+    "release": "results/robustness/metric_disagreement.csv",
+    "source_sha256": "58b4aa4c95e11036e32a26f13580a0fc2f94d63572058cf9017f62c5da7ac3ac",
+    "release_sha256": "58b4aa4c95e11036e32a26f13580a0fc2f94d63572058cf9017f62c5da7ac3ac",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/analytic_field_error.csv",
+    "release": "results/robustness/analytic_field_error.csv",
+    "source_sha256": "264fad9c967fda4982557db3c91bfa66def619a76bcd15a5827481a460d99905",
+    "release_sha256": "264fad9c967fda4982557db3c91bfa66def619a76bcd15a5827481a460d99905",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/robustness_variability.csv",
+    "release": "results/robustness/robustness_variability.csv",
+    "source_sha256": "80d27c1179e6d37f71da1c9f052b2ed65ed9fedcaa1fdf536a916242625e07ce",
+    "release_sha256": "80d27c1179e6d37f71da1c9f052b2ed65ed9fedcaa1fdf536a916242625e07ce",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/sample_size_sensitivity.csv",
+    "release": "results/robustness/sample_size_sensitivity.csv",
+    "source_sha256": "a6cb2348b8e7306790872c6def2ca3462267f1dcc485a21311086aafe08ec253",
+    "release_sha256": "a6cb2348b8e7306790872c6def2ca3462267f1dcc485a21311086aafe08ec253",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/selected_paired_summary.csv",
+    "release": "results/robustness/selected_paired_summary.csv",
+    "source_sha256": "6e9c866755ea6e2c64765ffdda41f2e203dd2bbcef933a46c21d008089502ad3",
+    "release_sha256": "6e9c866755ea6e2c64765ffdda41f2e203dd2bbcef933a46c21d008089502ad3",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/selected_paired_seed_means.csv",
+    "release": "results/robustness/selected_paired_seed_means.csv",
+    "source_sha256": "690a5fe1a88519c1ae3ab7024a1df80f41c39bdbf48888c5b9e63fc90eb47ab5",
+    "release_sha256": "690a5fe1a88519c1ae3ab7024a1df80f41c39bdbf48888c5b9e63fc90eb47ab5",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/aggregates.csv",
+    "release": "results/robustness/aggregates.csv",
+    "source_sha256": "2bc02c2cd9de9ea3be5ab6a343a1e08a87293b2a90588b9bf8a2794a45152073",
+    "release_sha256": "2bc02c2cd9de9ea3be5ab6a343a1e08a87293b2a90588b9bf8a2794a45152073",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/reference_cancellation.csv",
+    "release": "results/robustness/reference_cancellation.csv",
+    "source_sha256": "0725bbb79a7675e758ff07c5d888b5f4848662058a337c8419ccb975a38c9247",
+    "release_sha256": "0725bbb79a7675e758ff07c5d888b5f4848662058a337c8419ccb975a38c9247",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/additional_within_diagnostics.csv",
+    "release": "results/robustness/additional_within_diagnostics.csv",
+    "source_sha256": "9c9daa2c73ffebfad8c92d6e2881eddf3bc0fd0c5212b0098eeeb383d2347be6",
+    "release_sha256": "9c9daa2c73ffebfad8c92d6e2881eddf3bc0fd0c5212b0098eeeb383d2347be6",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/mismatch_summary.csv",
+    "release": "results/robustness/mismatch_summary.csv",
+    "source_sha256": "b81033caaadf611c0b657e78c137e62554040f86fa675864b2b1bf5af7604e52",
+    "release_sha256": "b81033caaadf611c0b657e78c137e62554040f86fa675864b2b1bf5af7604e52",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/field_error_budget_join.csv",
+    "release": "results/robustness/field_error_budget_join.csv",
+    "source_sha256": "c6cecfd1a211bfa7c32b64eff07ac8a7dace21df1e09a0602b7b19d09e6cdfe6",
+    "release_sha256": "c6cecfd1a211bfa7c32b64eff07ac8a7dace21df1e09a0602b7b19d09e6cdfe6",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/raw_within_correlations.csv",
+    "release": "results/robustness/raw_within_correlations.csv",
+    "source_sha256": "d1212aafc3be13a9adb286f9f21d3008d7aa8280490fea02fc5ea94ed4ed7c1e",
+    "release_sha256": "d1212aafc3be13a9adb286f9f21d3008d7aa8280490fea02fc5ea94ed4ed7c1e",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/results/phase6/mismatch_split_persistence.csv",
+    "release": "results/robustness/mismatch_split_persistence.csv",
+    "source_sha256": "edae0367718c9c52363c1083a171a7f277bab24cffca0a51596faf8cedd82386",
+    "release_sha256": "edae0367718c9c52363c1083a171a7f277bab24cffca0a51596faf8cedd82386",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/raw_metrics.csv",
+    "release": "results/medical/raw_metrics.csv",
+    "source_sha256": "8c751801653cd9a1f5e2233cad3cc8dc3a1e255f439fc3406ae70b60653ac2ca",
+    "release_sha256": "8c751801653cd9a1f5e2233cad3cc8dc3a1e255f439fc3406ae70b60653ac2ca",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/aggregates.csv",
+    "release": "results/medical/aggregates.csv",
+    "source_sha256": "4c82e70ea7b37d464596dea0024aa495f67c7b5832e26da4ae5916b2a5cbdd6f",
+    "release_sha256": "4c82e70ea7b37d464596dea0024aa495f67c7b5832e26da4ae5916b2a5cbdd6f",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/contrasts.csv",
+    "release": "results/medical/contrasts.csv",
+    "source_sha256": "68bac2527a20a3819b1ce270470914ab8e2fcb752080bedb9b5b243e463afe54",
+    "release_sha256": "68bac2527a20a3819b1ce270470914ab8e2fcb752080bedb9b5b243e463afe54",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/persistence.csv",
+    "release": "results/medical/persistence.csv",
+    "source_sha256": "8aabe22375a94f46a81e4f6f35df3be26fe751d3fced9a633242093b992c8be9",
+    "release_sha256": "8aabe22375a94f46a81e4f6f35df3be26fe751d3fced9a633242093b992c8be9",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/interpretation.json",
+    "release": "results/medical/interpretation.json",
+    "source_sha256": "8ffdaa8946d10f06bc411456cf89b21df31e60fe8d17d4ffa9812823020b18cf",
+    "release_sha256": "8ffdaa8946d10f06bc411456cf89b21df31e60fe8d17d4ffa9812823020b18cf",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/summary.json",
+    "release": "results/medical/summary.json",
+    "source_sha256": "67eec561c156b4e79177fec08c7e584a3a2630c01c0f4f5c77a65aa06ba1dea2",
+    "release_sha256": "67eec561c156b4e79177fec08c7e584a3a2630c01c0f4f5c77a65aa06ba1dea2",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/evidence/medical/frozen_protocol.json",
+    "release": "results/medical/frozen_protocol.json",
+    "source_sha256": "fdfffdceb1e862287f1cada67697db6cefcf658739f3562831f026e452dc5f9d",
+    "release_sha256": "fdfffdceb1e862287f1cada67697db6cefcf658739f3562831f026e452dc5f9d",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/revision/research_repository/experiments/phase7/official_metadata.json",
+    "release": "experiments/medical/official_metadata.json",
+    "source_sha256": "38bb6adb8670deed96bc2dfd0e480128da96eaa0f247b1f1815fc73969606900",
+    "release_sha256": "38bb6adb8670deed96bc2dfd0e480128da96eaa0f247b1f1815fc73969606900",
+    "change": "byte-identical"
+  },
+  {
+    "source": "outputs/focused_final/source/references.bib",
+    "release": "docs/references.bib",
+    "source_sha256": "cd10827b3d182c54e24702a8b897f7d9fee8d41d7429083fbe565ed6e1f79c96",
+    "release_sha256": "cd10827b3d182c54e24702a8b897f7d9fee8d41d7429083fbe565ed6e1f79c96",
+    "change": "byte-identical"
+  }
+]

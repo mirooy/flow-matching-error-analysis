@@ -1,0 +1,1 @@
+The task/evaluation manifests in `configs/synthetic/robustness/` identify budget, regime, capacity and fresh-subset evaluations. Their fixed selected-strength cells reproduce the original study; do not silently retune them from test data.

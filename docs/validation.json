@@ -1,0 +1,14 @@
+{
+  "imports": "pass",
+  "configuration_routes": "pass",
+  "mapped_artifacts": 96,
+  "sensitive_file_scan": "no matches in checked patterns",
+  "recorded_result_hashes": "unchanged",
+  "mathematical_tests": 35,
+  "quickstart": "passed",
+  "baseline_smoke": "passed",
+  "dataset": "local official checksum verified; network not retried",
+  "full_medical_rerun": false,
+  "github_uploaded": false,
+  "fresh_clone": "imports/configuration, CPU quickstart and archived-result verification passed"
+}

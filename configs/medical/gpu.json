@@ -1,0 +1,56 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "checkpoints": [
+    5000,
+    15000,
+    30000
+  ],
+  "width": 16,
+  "batch": 64,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "sigma": 0.1,
+  "source_variance": 1.01,
+  "n_eval": 256,
+  "eval_splits": [
+    0,
+    1,
+    2
+  ],
+  "projections": 256,
+  "nfe": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "threads": 4,
+  "source_seed": 71000,
+  "target_seed": 72000,
+  "direction_seed": 73000,
+  "benchmark_steps": 200,
+  "remaining_gpu_hours": 10,
+  "time_safety_factor": 1.5,
+  "feature_extractor": "fixed multiscale intensity: avgpool2/14 + avgpool4/7, concatenate/sqrt2",
+  "reference": "float64 DOP853, independently adaptive per source image",
+  "primary_contrasts": {
+    "euler": [
+      8,
+      32
+    ],
+    "heun": [
+      8,
+      16
+    ]
+  },
+  "relative_quality_threshold": 0.05,
+  "absolute_floor_rule": "0.05 times median of 12 validation-only target-target SW2 replicates, separately by representation",
+  "smoke": false,
+  "benchmark_eval_samples": 8
+}

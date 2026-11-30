@@ -1,0 +1,51 @@
+# Local environments and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.cache/
+build/
+dist/
+# Secrets, keys, machine configuration
+*.pem
+*.key
+*credentials*
+*secrets*
+.ssh/
+.aws/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated experiments, data and heavyweight arrays
+/data/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.log
+*.tmp
+*.partial
+# Conversation records and local agent state
+.codex/
+.agents/
+*conversation*
+*chat_history*
+# LaTeX compilation products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out

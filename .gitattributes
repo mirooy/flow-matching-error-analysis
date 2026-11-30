@@ -1,0 +1,4 @@
+# Keep archived CSV bytes intact, including their original CRLF line endings.
+*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.pdf binary
+*.png binary

@@ -1,0 +1,37 @@
+{
+  "medical_main": {
+    "script": "scripts/publication_medical.py",
+    "inputs": {
+      "results/medical/interpretation.json": "8ffdaa8946d10f06bc411456cf89b21df31e60fe8d17d4ffa9812823020b18cf",
+      "results/medical/raw_metrics.csv": "8c751801653cd9a1f5e2233cad3cc8dc3a1e255f439fc3406ae70b60653ac2ca"
+    },
+    "type": "recorded empirical results"
+  },
+  "gaussian_counterexample": {
+    "script": "scripts/publication_synthetic.py",
+    "inputs": {},
+    "type": "analytical illustration"
+  },
+  "synthetic_solver_comparison": {
+    "script": "scripts/publication_synthetic.py",
+    "inputs": {
+      "results/baseline/seed_aggregates.csv": "9820044e3c299d1356fffbca9be3ac9aaa32bda70ad982456a28f42bc0791bb5",
+      "results/regularization/baseline_quantile_cancellation.csv": "d482950eef543bf5fa73c9827bcb68dc3c279c6f0a2b00040ca6841599c050d9"
+    },
+    "type": "recorded empirical results"
+  },
+  "complete_medical_contrasts": {
+    "script": "scripts/rebuild_figures.py",
+    "inputs": {
+      "results/medical/contrasts.csv": "68bac2527a20a3819b1ce270470914ab8e2fcb752080bedb9b5b243e463afe54"
+    },
+    "type": "recorded empirical results"
+  },
+  "regularization_validation": {
+    "script": "scripts/rebuild_figures.py",
+    "inputs": {
+      "results/regularization/seed_aggregates.csv": "fff6c74e6efe0a547044854898f02213d1446b4df155ae198fdd31dc35dfa965"
+    },
+    "type": "recorded empirical results"
+  }
+}

@@ -1,0 +1,1 @@
+Run `python scripts/quickstart.py` for the exact Gaussian counterexample and `python scripts/analytical_controls.py` for additional derivative and convergence controls. Outputs are demonstrations in `runs/`, not replacements for published measurements.

@@ -1,0 +1,84 @@
+{
+  "status": "Accelerator external-validation experiment",
+  "evaluations": 27,
+  "solver_space_rows": 648,
+  "all_references_converged": true,
+  "max_reference_endpoint_l2_delta": 9.853350247422911e-06,
+  "max_identity_residual": 5.551115123125783e-17,
+  "contrasts": 108,
+  "meaningful_by_space": {
+    "pixel": 5,
+    "feature": 7
+  },
+  "all_three_split_cases": [
+    {
+      "seed": 42.0,
+      "step": 15000.0,
+      "solver": "heun",
+      "space": "pixel",
+      "meaningful_splits": 3,
+      "splits": 3
+    },
+    {
+      "seed": 42.0,
+      "step": 15000.0,
+      "solver": "heun",
+      "space": "feature",
+      "meaningful_splits": 3,
+      "splits": 3
+    }
+  ],
+  "absolute_floors": {
+    "pixel": 0.004361546403328022,
+    "feature": 0.00023121898287652802
+  },
+  "overlap": {
+    "0_1": 0,
+    "0_2": 0,
+    "1_2": 0
+  },
+  "compute_ledger": [
+    {
+      "stage": "benchmark",
+      "status": "complete",
+      "device": "cuda",
+      "seconds": 11.52846788149327,
+      "config_sha256": "6d083608d781a8b3abcad531c242a74b9136469bc5ebae106fdf9328a61fd02d"
+    },
+    {
+      "stage": "prepare",
+      "status": "failed",
+      "device": "cuda",
+      "seconds": 0.00034759286791086197,
+      "config_sha256": "6d083608d781a8b3abcad531c242a74b9136469bc5ebae106fdf9328a61fd02d"
+    },
+    {
+      "stage": "benchmark",
+      "status": "complete",
+      "device": "cuda",
+      "seconds": 30.196847655810416,
+      "config_sha256": "6d211af4f0b0893fe1ab982da1286bc1aa589a60c7bb65a3f2ca052adbe0446e"
+    },
+    {
+      "stage": "prepare",
+      "status": "complete",
+      "device": "cuda",
+      "seconds": 0.5390701796859503,
+      "config_sha256": "6d211af4f0b0893fe1ab982da1286bc1aa589a60c7bb65a3f2ca052adbe0446e"
+    },
+    {
+      "stage": "train",
+      "status": "complete",
+      "device": "cuda",
+      "seconds": 1338.6379876015708,
+      "config_sha256": "6d211af4f0b0893fe1ab982da1286bc1aa589a60c7bb65a3f2ca052adbe0446e"
+    },
+    {
+      "stage": "evaluate",
+      "status": "complete",
+      "device": "cuda",
+      "seconds": 28375.964378786273,
+      "config_sha256": "6d211af4f0b0893fe1ab982da1286bc1aa589a60c7bb65a3f2ca052adbe0446e"
+    }
+  ]
+}
