@@ -39,7 +39,7 @@ for i,step in enumerate([5000,15000,30000]):
    ax.text(x+.5,y+.5,f'{v[y,x]:.1f}'+('*' if int(float(r['meaningful'])) else ''),ha='center',va='center',fontsize=8)
   im=ax.pcolormesh(np.arange(4),np.arange(4),v,cmap='coolwarm',vmin=-limit,vmax=limit,rasterized=False)
   ax.set(xlim=(0,3),ylim=(3,0),xticks=np.arange(3)+.5,yticks=np.arange(3)+.5,xticklabels=[0,1,2],yticklabels=[42,43,44],xlabel='Subset',ylabel='Seed',title=f'{step//1000}k: {solver}, {space}')
-f.colorbar(im,ax=axes,label='SW increase / frozen threshold',shrink=.8);save(f,'complete_medical_contrasts')
+cb=f.colorbar(im,ax=axes,label='SW increase / frozen threshold',shrink=.8);cb.solids.set_rasterized(False);save(f,'complete_medical_contrasts')
 if args.endpoints:
  z=np.load(args.endpoints);fp=json.load(args.protocol.open());idx=fp['test_indices'];print('index type',type(idx).__name__)
  selected=(idx['0'] if isinstance(idx,dict) else idx[0])[:4]
