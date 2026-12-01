@@ -1,0 +1,26 @@
+[
+  {
+    "batch": 256,
+    "dataset": "moons",
+    "seed": 142,
+    "method": "ot",
+    "steps": 100,
+    "training_seconds": 1.354370546527207,
+    "coupling_seconds": 1.1464013662189245,
+    "seconds_per_step": 0.013543705465272069,
+    "gpu_hours": 0,
+    "final_loss_per_dim": 0.14521579444408417
+  },
+  {
+    "batch": 512,
+    "dataset": "moons",
+    "seed": 142,
+    "method": "ot",
+    "steps": 100,
+    "training_seconds": 7.850913449190557,
+    "coupling_seconds": 7.54040018375963,
+    "seconds_per_step": 0.07850913449190557,
+    "gpu_hours": 0,
+    "final_loss_per_dim": 0.13437803089618683
+  }
+]

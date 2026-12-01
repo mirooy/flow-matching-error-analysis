@@ -1,0 +1,14 @@
+[
+  {
+    "seed": 42,
+    "all_model_tensors_equal": true
+  },
+  {
+    "seed": 43,
+    "all_model_tensors_equal": true
+  },
+  {
+    "seed": 44,
+    "all_model_tensors_equal": true
+  }
+]

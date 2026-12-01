@@ -1,0 +1,15 @@
+dataset,coupling,protocol,seeds,energy_paths,mean,sd
+GMM,Independent,published,5,not established,0.222,0.032
+GMM,Minibatch OT,published,5,not established,0.018,0.014
+Two Moons,Independent,published,5,not established,0.841,0.148
+Two Moons,Minibatch OT,published,5,not established,0.087,0.061
+GMM,Independent,historical adapted,3,64,0.273,0.022
+GMM,Minibatch OT,historical adapted,3,64,0.009,0.007
+Two Moons,Independent,historical adapted,3,64,0.856,0.09
+Two Moons,Minibatch OT,historical adapted,3,64,0.254,0.112
+Two Moons,Minibatch OT,adapted,5,64,0.21166359993872796,0.11795727049600412
+Two Moons,Minibatch OT,adapted,5,512,0.11568619820318067,0.07532129488206299
+Two Moons,Minibatch OT,batch512,5,64,0.19809568336858946,0.05508738246815263
+Two Moons,Minibatch OT,batch512,5,512,0.0788755942800166,0.03145529499718129
+Two Moons,Minibatch OT,budget6000,5,64,0.2241952957434747,0.032777265972826514
+Two Moons,Minibatch OT,budget6000,5,512,0.10196520011452959,0.043121488537978106

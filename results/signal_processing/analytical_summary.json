@@ -1,0 +1,18 @@
+{
+  "kind": "analytic controls; no learned model evidence",
+  "seed": 2026,
+  "dtype": "float64",
+  "device": "cpu",
+  "reference_endpoint_difference": 3.361755318564974e-13,
+  "reference_exact_error": 4.440892098500626e-16,
+  "reference_nfe": [
+    74,
+    134
+  ],
+  "solver_orders": {
+    "euler": 0.9897869109269292,
+    "heun": 1.9915303483808835
+  },
+  "gpu_hours": 0,
+  "wall_seconds": 3.221386890858412
+}

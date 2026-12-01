@@ -1,0 +1,7 @@
+{
+ "purpose":"Prespecified one-factor Two Moons OT-CFM reproduction-gap investigation; no hyperparameter selection",
+ "seeds":[42,43,44,45,46],
+ "arms":{"adapted":{"batch_size":256,"steps":3000},"batch512":{"batch_size":512,"steps":3000},"budget6000":{"batch_size":256,"steps":6000}},
+ "evaluation":{"noise_seed":20261127,"samples":512,"projections":128,"energy_samples":[64,512],"quadrature_points":257,"reference_acceptance_rmse":1e-7},
+ "limitations":"Fixed updates, replacement draws, fresh NumPy dataset and converged DOP853 remain adapted; five seeds do not imply exact replication. Batch effect includes changed number of examples per update. No test-based selection or extra GPU training."
+}

@@ -1,0 +1,18 @@
+{
+ "type":"Source-derived documentation; not an executable exact-reproduction claim",
+ "paper":"Tong et al., TMLR 2024, Table 2 and Appendix E.2",
+ "official_repository":"https://github.com/atong01/conditional-flow-matching",
+ "snapshot":"7c653857de4c25b979a740ef8b6a5d5ddb09b6c1",
+ "network":{"hidden_dims":[64,64,64],"activation":"selu","time_concatenation":true},
+ "optimizer":{"name":"AdamW","lr":0.001,"weight_decay":0.00001},
+ "batch_size":512,"sigma_min":0.1,"maximum_epochs":1000,"validation_every_epochs":10,
+ "paper_stopping":"No validation improvement for 30 epochs; 100-minute per-CFM limit",
+ "code_default_stopping":"patience=100 validation checks, monitor val/loss, mode min",
+ "code_data_split":[10000,1000,1000],
+ "moons":{"generator":"sklearn.datasets.make_moons","noise":0.05,"scale":2,"x_shift":-1},
+ "paper_solver":"Runge-Kutta45 (rk4), 101 timesteps: internally ambiguous wording",
+ "code_solver":{"ode_solver":"euler","rtol":0.00001,"atol":0.00001,"output_times":101},
+ "wasserstein_code":"power=2 squares Euclidean cost, solves EMD, then takes square root",
+ "path_energy_code":"SquaredL2Reg returns sum of squared velocity coordinates; integrated as augmented state",
+ "unresolved":"Exact Table 2 run-specific overrides, NPE postprocessing and published sample realization are not established by this snapshot."
+}

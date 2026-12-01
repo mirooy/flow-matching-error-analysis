@@ -160,3 +160,7 @@ python scripts/submission_figures.py --endpoints PATH_TO_eval_42_15000_0/endpoin
 ```
 
 The original endpoint archive is not distributed. The published panel can be inspected, but cannot be reconstructed from the compact results alone. This limitation does not affect the seven quantitative vector plots. Full original checkpoint-to-endpoint verification also requires undistributed checkpoints and arrays.
+
+## Signal Processing reproduction-gap supplement
+
+The separate [controlled investigation](docs/SIGNAL_PROCESSING.md) extends only the Two Moons OT-CFM reproduction: five seeds, batch-only and budget-only comparisons, and a fixed-model path-energy sample-count check. Original three-seed measurements and the main study's findings are preserved. Source-derived original settings and runnable adapted configurations are under `configs/signal_processing/`; compact measurements are under `results/signal_processing/`. The three focused report figures can be regenerated with `python scripts/signal_processing_figures.py`. Personal course submissions are not included in this repository.
